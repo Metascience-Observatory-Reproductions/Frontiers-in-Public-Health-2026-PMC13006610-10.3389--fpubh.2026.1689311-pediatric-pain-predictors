@@ -13,6 +13,10 @@
 Saleh M. Kardm, Abdulmohsen Saeed Kardm, Ziad Ahmed Alanazi, Tariq Abdullah Aldugman, Ravi Shankar Reddy, Ajay Prashad Gautam, Turki Ahmed Alqahtani. "Whole-body biomechanical and lifestyle predictors of pediatric musculoskeletal pain: a multi-center cross-sectional study". *Frontiers in Public Health* 14, article 1689311 (2026).
 DOI: [10.3389/fpubh.2026.1689311](https://doi.org/10.3389/fpubh.2026.1689311) · Europe PMC: [PMC13006610](https://europepmc.org/article/PMC/PMC13006610)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `Table_1.xlsx` (sheet `Sheet1`, 550 rows, 12 columns) is the paper's supplementary file; `Table_1.csv` is its transcription (column `row` = spreadsheet row). The data availability statement says: "The datasets presented in this study can be found in online repositories. The names of the repository/repositories and accession number(s) can be found in the article/Supplementary material."
@@ -181,7 +185,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The author(s) declared that financial support was received for this work and/or its publication. Deanship of Research and Graduate Studies at King Khalid University for funding this work through the Large Research Project under grant number RGP. 2/336/46."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
